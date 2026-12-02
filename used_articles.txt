@@ -11,6 +11,7 @@ th-baito-recommend-menu.html
 th-baito-waiting-apology.html
 th-bakari-darake-mamire-difference.html
 th-bakari-ka-usage.html
+th-bank-account-japanese.html
 th-convenience-bag-japanese.html
 th-convenience-warmup-japanese.html
 th-corporate-interview-manners.html
@@ -37,6 +38,7 @@ th-love-phrases-japanese.html
 th-mama-nagara-difference.html
 th-monjayaki-master.html
 th-moving-address-japanese.html
+th-nara-usage.html
 th-okonomiyaki-master.html
 th-ramen-master-japanese.html
 th-saserareru-shieki-ukemi.html
@@ -53,6 +55,7 @@ th-ukemi-passive-guide.html
 th-untranslatable-japanese.html
 th-utility-bills-payment.html
 th-visa-renewal-japan.html
+th-visual-novel-thai.html
 th-wa-ga-difference.html
 th-wo-kara-movement.html
 th-ya-nado-toka-list.html
